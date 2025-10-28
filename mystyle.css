@@ -20,15 +20,9 @@ img{
     max-width: 100%;
 }
 
-.about-container {
-    display: flex;
-    flex-direction: row;
-
-}
-
 /*utilities*/
 .container{
-    width: 85%;
+    width: 95%;
     margin:20px auto;
 }
 
@@ -53,7 +47,7 @@ header{
 }
 .menu-container{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
     align-items: center;
 }
 /*main*/
@@ -61,14 +55,19 @@ header{
 .about-container{
     display: flex;
     justify-content: center;
+    margin:auto ;
+    
 }
 .houses-container{
-
+width: 60%;
+display: flex;
+margin: auto;
 }
 .house-item{
     background-color: #dedede;
-    
+   
 }
 .house-item-text{
     padding: 20px;
+    text-decoration: double;
 }
